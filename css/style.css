@@ -1,0 +1,49 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+@font-face {
+    font-family: MC;
+    src: url(../fonts/MountainsofChristmas-Bold.ttf);
+}
+
+.container{
+    width: 80%;
+    height: 100vh;
+    /* background-color: rgb(243, 255, 211); */
+    margin: 0 auto;
+}
+
+.name{
+    font-family: MC;
+    font-size: 36px;
+    text-align: center;
+    color: darkgreen;
+    padding-top: 24px;
+    margin-bottom: 24px;
+}
+
+.gallery{
+    display: flex;
+    justify-content: space-around;
+}
+
+.gallery__img{
+    width: 280px;
+    object-fit: cover;
+}
+
+@media screen and (max-width: 390px){
+    .container{
+        /* background-color: chartreuse; */
+    }
+
+    .gallery{
+        flex-direction: column;
+    }
+
+    .gallery__img{
+        margin-bottom: 24px;
+    }
+
+}
